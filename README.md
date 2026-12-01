@@ -1,4 +1,6 @@
-# Defaio Hotel API
+# Hotel API
+
+> Desafio técnico da Senior Sistemas (2025).
 
 API REST para gestão de **hóspedes** e **check-ins** de hotel, com cálculo de valores de hospedagem
 (diárias, garagem e diária extra por saída após 16:30).
@@ -18,33 +20,17 @@ API REST para gestão de **hóspedes** e **check-ins** de hotel, com cálculo de
 
 ## Subindo o banco (PostgreSQL) com Docker
 
-Crie um arquivo `docker-compose.yml` (na raiz do projeto) com o conteúdo abaixo e execute:
-
-```yaml
-services:
-  db:
-    image: postgres:16
-    environment:
-      POSTGRES_DB: hotel
-      POSTGRES_USER: hotel
-      POSTGRES_PASSWORD: hotel
-    ports:
-      - "5432:5432"
-```
-
-Suba o banco:
+O `docker-compose.yml` já está na raiz do repositório (Postgres 16, banco/usuário/senha `hotel`):
 
 ```bash
 docker compose up -d
 ```
 
-> **Anote as credenciais** (DB=hotel / USER=hotel / PASS=hotel) e ajuste seu `application.properties`/`application.yml` conforme necessário.
-
 ---
 
 ## Rodando a aplicação
 
-Na raiz do projeto:
+Na pasta `defaio-hotel-api`:
 
 ```bash
 # Linux/macOS
